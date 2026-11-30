@@ -255,6 +255,7 @@ h1 span {
 .links .btn:nth-child(4) { animation-delay: 1.1s; }
 .links .btn:nth-child(5) { animation-delay: 1.2s; }
 .links .btn:nth-child(6) { animation-delay: 1.3s; }
+.links .btn:nth-child(7) { animation-delay: 1.4s; }
 
 .btn::before {
   content: "";
@@ -299,7 +300,8 @@ h1 span {
 .btn:hover .arr { transform: translateX(4px); }
 
 /* primary menu + call highlight */
-#openMenu {
+#openMenu,
+.btn.order {
   border-color: var(--orange);
   background: linear-gradient(135deg, rgba(255, 122, 0, 0.18), rgba(255, 122, 0, 0.04));
 }
